@@ -117,7 +117,7 @@ private:
             });
     }
 
-    // 🔥 ОЧЕРЕДЬ ОТПРАВКИ (фикс всех багов)
+    
     void do_write(const std::string& message) {
         auto msg = std::make_shared<std::string>(message);
         write_queue_.push(msg);
