@@ -19,6 +19,8 @@
 
 `cl /EHsc /std:c++17 /D ASIO_STANDALONE /I "../asio" server.cpp /link ws2_32.lib`
 
+"C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Auxiliary\Build\vcvars64.bat"
+
 **2.2)** Запустить `server.exe` и не закрывать.
 
 Если Вы сделали все правильно будет виден текст: ***Server started on port .....***
