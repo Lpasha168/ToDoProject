@@ -65,7 +65,7 @@ void NetworkManager::sendCommand(const QString& cmd) {
     });
 }
 
-// ✅ безопасный LIST
+
 void NetworkManager::requestList() {
     if (listRequestInProgress) return;
 
@@ -130,7 +130,7 @@ void NetworkManager::processResponse(const std::string& line) {
 
             currentTasks.clear();
             collectingList = false;
-            listRequestInProgress = false; // ✅ КРИТИЧЕСКИЙ ФИКС
+            listRequestInProgress = false; // 
         }
         else if (line.rfind("TASK ", 0) == 0) {
             currentTasks.append(QString::fromStdString(line.substr(5)));
