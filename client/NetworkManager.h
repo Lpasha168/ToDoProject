@@ -21,7 +21,7 @@ public:
     void connectToHost(const QString& host, unsigned short port);
 
     void sendCommand(const QString& cmd);
-    void requestList(); // ✅ новый безопасный LIST
+    void requestList(); 
 
 signals:
     void connected();
@@ -54,7 +54,7 @@ private:
     // LIST state
     bool collectingList = false;
     QStringList currentTasks;
-    bool listRequestInProgress = false; // ✅ фикс
+    bool listRequestInProgress = false; 
 };
 
 #endif
