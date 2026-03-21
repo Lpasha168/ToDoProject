@@ -8,17 +8,16 @@
 
 ### Как запустить?
 -**1)** Скачать библиотеку Asio для работы с сервером:
-[Ссылка на сайт](https://think-async.com/Asio/)
+[Ссылка на сайт](https://think-async.com/Asio/).
+
 -**1.1)** Распаковать `asio-1.36.0/include` в `ToDoProject/asio/`
-В итоге должно выглядеть так:
-TodoProject/
-└── asio/
-      └── asio.hpp          
-      └── asio/
+
     
 **2)** В папке `ToDoProject/server` открыть командную строку и вставить команду:
 `g++ -std=c++17 -DASIO_STANDALONE -DASIO_DISABLE_IOCP -D_WIN32_WINNT=0x0A00 -I../asio server.cpp -pthread -lws2_32 -o server`
+
 **2.2)** Запустить `server.exe` и не закрывать.
+
 Если Вы сделали все правильно будет виден текст: ***Server started on port .....***
 
 
