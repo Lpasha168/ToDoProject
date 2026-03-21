@@ -16,6 +16,9 @@
 **2)** В папке `ToDoProject/server` открыть командную строку и вставить команду:
 `g++ -std=c++17 -DASIO_STANDALONE -DASIO_DISABLE_IOCP -D_WIN32_WINNT=0x0A00 -I../asio server.cpp -pthread -lws2_32 -o server`
 
+
+`cl /EHsc /std:c++17 /D ASIO_STANDALONE /I "../asio" server.cpp /link ws2_32.lib`
+
 **2.2)** Запустить `server.exe` и не закрывать.
 
 Если Вы сделали все правильно будет виден текст: ***Server started on port .....***
