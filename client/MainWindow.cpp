@@ -102,7 +102,7 @@ void MainWindow::onAddClicked() {
 }
 
 void MainWindow::onRefreshClicked() {
-    networkManager->requestList(); // ✅ только так
+    networkManager->requestList(); 
 }
 
 void MainWindow::onDoneClicked() {
